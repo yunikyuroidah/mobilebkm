@@ -3,7 +3,7 @@
 Aplikasi mobile Flutter untuk PT Berkah Karya Mansyur yang mendukung login,
 dashboard ringkas, dan pengelolaan data operasional.
 
-![Mockup aplikasi](bkm/forReadme.png)
+![Mockup aplikasi](Bbkm/forReadme.png)
 
 ## Fitur utama
 - Login admin
